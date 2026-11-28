@@ -1,59 +1,39 @@
-# UserAuthenticationSystem
+# User Authentication System (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.2.
+The **Angular** frontend for a complete signup / login flow, connected to a NestJS + JWT API.
 
-## Development server
+Backend: [User-Authentication-Server](https://github.com/DevShahroz/User-Authentication-Server) (NestJS, TypeORM, JWT)
 
-To start a local development server, run:
+## Features
 
-```bash
-ng serve
+- Signup and login pages with form validation
+- Auth service that calls the API and stores the JWT
+- Route protection so only logged-in users reach private pages
+- Clean separation between pages and services
+
+## Tech stack
+
+- Angular (standalone components) + TypeScript
+- Angular Router and HttpClient
+- JWT-based authentication
+
+## Structure
+
+```
+src/app
+├── pages      # signup, login and protected pages
+└── services   # auth / API services
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Running locally
 
 ```bash
-ng generate component component-name
+npm install
+ng serve   # http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Start the backend first so the login and signup requests have an API to talk to.
 
-```bash
-ng generate --help
-```
+---
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Built by **Muhammad Shahroz Amir**, Full-Stack Developer (Angular & NestJS) · [LinkedIn](https://www.linkedin.com/in/m-shahroz-amir)
